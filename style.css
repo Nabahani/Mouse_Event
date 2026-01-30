@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: darkblue;
+    color: aliceblue;
+    font-family: cursive;
+}
+
+.container {
+    display: flex;
+    gap: 50px;
+}
+
+.mouse-event p {
+    text-align: center;
+    margin: 10px;
+    color: lightgray;
+    font-size: 14px;
+}
+
+.event {
+    border: 1px solid lightgray;
+    min-width: 180px;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        flex-direction: column;
+    }
+}
